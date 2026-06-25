@@ -1,0 +1,22 @@
+[project]
+name = "final-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "bishnupaudel",email = "ribishnu@gmail.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel (>=7.2.0,<8.0.0)",
+    "pandas (>=3.0.3,<4.0.0)",
+    "requests (>=2.34.2,<3.0.0)",
+    "google-cloud-storage (>=3.0.0,<4.0.0)",
+    "pathlib (>=1.0.1,<2.0.0)",
+    "dbt (>=1.0.0.40.17,<2.0.0.0.0)",
+    "dbt-bigquery (>=1.11.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
