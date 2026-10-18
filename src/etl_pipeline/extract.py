@@ -4,8 +4,8 @@ import os
 import zipfile
 
 url = 'https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip'
-zip_path = '/home/ribishnu/code/bishnupaudel/data-engineering-challenges/final_project/open_university_data/open_university_data.zip'
-extract_dir = '/home/ribishnu/code/bishnupaudel/data-engineering-challenges/final_project/open_university_data'
+zip_path = 'open_university_data.zip'
+extract_dir = 'open_university_data'
 
 def download_and_extract_all(url, zip_path, extract_dir):
     """Downloads a ZIP file from the specified URL and extracts its contents to the specified directory.
