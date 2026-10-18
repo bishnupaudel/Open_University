@@ -11,18 +11,18 @@ def load_to_bigquery(local_path: str, dataset_id: str):
 
     # 1. Error Guard: Check if the path actually exists
     if not base_path.exists():
-        raise FileNotFoundError(f"❌ The path '{local_path}' does not exist.")
+        raise FileNotFoundError(f"The path '{local_path}' does not exist.")
 
     # 2. Error Guard: Check if the path is a directory
     if not base_path.is_dir():
-        raise NotADirectoryError(f"❌ The path '{local_path}' is a file, not a directory.")
+        raise NotADirectoryError(f"The path '{local_path}' is a file, not a directory.")
 
     # Find all CSV files in the folder
     csv_files = list(base_path.glob("*.csv"))
 
     # 3. Error Guard: Check if there are actually CSVs inside
     if not csv_files:
-        raise FileNotFoundError(f"❌ No CSV files found inside the directory '{local_path}'.")
+        raise FileNotFoundError(f" No CSV files found inside the directory '{local_path}'.")
 
     dataset_ref = f"{client.project}.{dataset_id}"
     print(f"Dataset check if exists '{dataset_ref}'...")
