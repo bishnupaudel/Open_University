@@ -25,7 +25,7 @@ def load_to_gcs(bucket_name, local_path, gcs_prefix):
     print(f'File {file_path} uploaded to gs://{bucket_name}/{blob_name}')
 
 bucket = 'open_university_data'
-local_dir = '/home/ribishnu/code/bishnupaudel/data-engineering-challenges/final_project/open_university_data'
+local_dir = 'open_university_data'
 gcs_folder= 'student_data'
 
 # loading all files into GCS
