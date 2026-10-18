@@ -60,7 +60,7 @@ def load_to_bigquery(local_path: str, dataset_id: str):
 
     print("All files processed successfully!")
 
-local_path = '/home/ribishnu/code/bishnupaudel/data-engineering-challenges/final_project/open_university_data'
+local_path = 'open_university_data'
 dataset_id = 'open_university_dbt'
 
 load_to_bigquery(local_path=local_path, dataset_id=dataset_id)
